@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="Testproof octopus mascot holding a test tube">
+  <defs>
+    <clipPath id="tube-clip">
+      <rect x="796" y="256" width="100" height="328" rx="50"/>
+    </clipPath>
+  </defs>
+  <g fill="none" stroke-linecap="round" stroke-width="78">
+    <path d="M272 600 C252 700 300 780 276 876" stroke="#6A3DF0"/>
+    <path d="M384 615 C368 715 412 792 390 886" stroke="#7C4DFF"/>
+    <path d="M496 620 C512 720 468 798 492 892" stroke="#6A3DF0"/>
+    <path d="M608 615 C626 712 582 790 606 884" stroke="#7C4DFF"/>
+    <path d="M708 600 C730 695 686 772 710 862" stroke="#6A3DF0"/>
+  </g>
+  <path d="M248 530 C158 492 138 392 188 298" fill="none" stroke="#7C4DFF" stroke-width="88" stroke-linecap="round"/>
+  <path d="M185 648 C185 382 318 178 480 178 C642 178 775 382 775 648 C775 682 655 700 480 700 C305 700 185 682 185 648 Z" fill="#7C4DFF"/>
+  <circle cx="348" cy="292" r="19" fill="#4FE3B1"/>
+  <circle cx="628" cy="268" r="15" fill="#4FE3B1"/>
+  <ellipse cx="480" cy="622" rx="104" ry="50" fill="#4FE3B1"/>
+  <circle cx="408" cy="432" r="60" fill="#FFF6E5"/>
+  <circle cx="556" cy="432" r="60" fill="#FFF6E5"/>
+  <circle cx="420" cy="438" r="31" fill="#241B4D"/>
+  <circle cx="568" cy="438" r="31" fill="#241B4D"/>
+  <circle cx="431" cy="427" r="11" fill="#FFFFFF"/>
+  <circle cx="579" cy="427" r="11" fill="#FFFFFF"/>
+  <ellipse cx="338" cy="524" rx="35" ry="21" fill="#FF8FB3"/>
+  <ellipse cx="626" cy="524" rx="35" ry="21" fill="#FF8FB3"/>
+  <path d="M444 528 Q482 566 520 528" fill="none" stroke="#241B4D" stroke-width="16" stroke-linecap="round"/>
+  <g transform="rotate(14 846 420)">
+    <rect x="790" y="250" width="112" height="340" rx="56" fill="#FFF6E5" stroke="#4A2FBF" stroke-width="12"/>
+    <g clip-path="url(#tube-clip)">
+      <path d="M790 418 Q818 396 846 418 Q874 440 902 418 L902 590 L790 590 Z" fill="#4FE3B1"/>
+      <circle cx="828" cy="492" r="13" fill="#FFF6E5"/>
+      <circle cx="862" cy="532" r="9" fill="#FFF6E5"/>
+    </g>
+    <rect x="770" y="210" width="152" height="60" rx="30" fill="#4A2FBF"/>
+  </g>
+  <path d="M712 584 C788 610 848 592 868 538" fill="none" stroke="#7C4DFF" stroke-width="86" stroke-linecap="round"/>
+</svg>
